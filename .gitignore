@@ -1,0 +1,20 @@
+# Build and package state
+/node_modules/
+/.next/
+/out/
+/dist/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+# Private configuration and progress
+.env*
+*.pem
+*.key
+analyst-fieldbook-*.json
+!package.json
+!package-lock.json
+/.openai/
+/.sites-runtime/
+/.wrangler/
+/.codex/
+.DS_Store
