@@ -1,34 +1,81 @@
-# Analyst Fieldbook
+<div align="center">
+  <img src="./public/favicon.svg" alt="Analyst Fieldbook" width="64" height="64" />
+  <h1>Analyst Fieldbook</h1>
+  <p><strong>Learn by doing. Build by learning. Prepare for a career in data analytics.</strong></p>
+  <p>A project-first workspace for aspiring data analysts.</p>
+  <p>
+    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white" />
+    <img alt="React" src="https://img.shields.io/badge/React-262626?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-262626?style=flat-square&logo=typescript&logoColor=3178C6" />
+    <img alt="Project-based learning" src="https://img.shields.io/badge/Project--based-learning-B88A63?style=flat-square" />
+  </p>
+  <p>
+    <a href="#why-i-built-this">About</a> ·
+    <a href="#what-it-offers">Features</a> ·
+    <a href="#getting-started">Getting started</a> ·
+    <a href="#the-learning-journey">Learning journey</a>
+  </p>
+</div>
 
-I built Analyst Fieldbook as a personal learning and career management platform to guide my journey toward becoming a Data Analyst. Instead of studying tools in isolation, I wanted a structured way to learn by solving real analytical problems, build practical evidence of my skills, and stay consistent while working toward an internship and a data analyst role.
+---
 
-The app turns that goal into an actionable, project-first workspace, where learning, practice, portfolio development and career preparation happen together.
+## Why I built this
 
-## Features
+I built **Analyst Fieldbook** to guide my own journey toward becoming a Data Analyst. Learning Excel, SQL, Python and other tools separately felt disconnected. I wanted to understand how they work together on a real analytical problem, rather than simply finish tutorials.
 
-- **Guided curriculum:** 27 hands-on modules spanning Excel, SQL, Power BI, Python, Pandas and statistics, each with an exercise, deliverable, completion criteria and check question.
-- **Adaptive daily planning:** recommended tasks reflect your current progress, modules needing review, available study time and internship target.
-- **Skill tracker:** record self-assessed proficiency separately from demonstrated module progress.
-- **Portfolio development:** build an end-to-end Retail Operations Analysis project using the included synthetic dataset and milestone checklist.
-- **Career preparation:** manage resume tasks, certifications, interview questions and a review journal.
-- **Progress persistence:** browser-local storage with JSON export and restore for portability.
-- **Dark-only interface:** espresso tones, subtle warm highlights and responsive layouts.
+So I created a workspace that brings structured learning, hands-on practice, portfolio development and career preparation together. The goal is to build practical evidence of my skills, stay consistent and work toward an internship and eventually a data analyst role.
+
+## What it offers
+
+| Feature | What you can do |
+| :--- | :--- |
+| **Guided curriculum** | Work through 27 hands-on modules with exercises, deliverables, completion criteria and check questions. |
+| **Adaptive daily planner** | Get task recommendations based on your progress, review needs, available study time and internship target. |
+| **Skill tracker** | Track self-assessed proficiency separately from demonstrated module progress. |
+| **Portfolio project** | Complete an end-to-end Retail Operations Analysis project with a practice dataset and milestone checklist. |
+| **Career preparation** | Organize resume tasks, certifications, interview practice and review notes. |
+| **Progress and backups** | Save progress locally in your browser, and export or restore it using JSON. |
+
+The interface uses a dark-only espresso palette with subtle warm highlights and responsive layouts, designed for focused study.
+
+## The learning journey
+
+**Excel → SQL → Power BI → Python → Pandas → Statistics**
+
+Rather than treating each tool as a separate course, the curriculum connects them through practical analytical tasks.
+
+1. **Assess** — Set your goals and record your current skill levels.
+2. **Learn and practice** — Complete modules and exercises in your own analytical tools.
+3. **Demonstrate** — Capture evidence and answer check questions before marking modules complete.
+4. **Review and adapt** — Record difficulties and rebalance your daily plan.
+5. **Build and prepare** — Assemble portfolio deliverables, update your resume and practice interviews.
+
+### Featured project: Retail Operations Analysis
+
+The included practice dataset contains **720 synthetic orders**, with deliberately introduced duplicates, inconsistent region names and missing ratings.
+
+The project connects data cleaning, querying, analysis and visualization into one portfolio workflow.
+
+> The dataset is synthetic, not actual retailer or customer data. Analyst Fieldbook guides and tracks your practical work; it does not automatically grade external files, execute SQL or replace a full theory course.
 
 ## Getting started
 
-### Prerequisites
-
-- Node.js 22.13 or newer
-- npm
+**Prerequisites:** Node.js 22.13 or newer and npm.
 
 ```bash
+git clone https://github.com/Sriharsh-A/Analyst-Fieldbook.git
+cd Analyst-Fieldbook
 npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). In **Settings**, enter your study time and target dates. Download the CSV from **Portfolio project**, then use **Daily plan** to build your first study session.
+Open [http://localhost:3000](http://localhost:3000).
 
-For a production build:
+- Go to **Settings** to enter your study time and target dates.
+- Download the CSV from **Portfolio project**.
+- Open **Daily plan** to start your first study session.
+
+### Production build
 
 ```bash
 npm run typecheck
@@ -36,19 +83,16 @@ npm run build
 npm start
 ```
 
-## Learning workflow
+## Tech stack
 
-1. Set goals and assess your current skills.
-2. Work through the curriculum by completing the exercises in your own tools.
-3. Capture evidence and answer the check question before marking a module complete.
-4. Record difficulties in the review journal and rebalance the daily plan.
-5. Assemble the project deliverables, update your resume and practice interviews.
+| Layer | Technology |
+| :--- | :--- |
+| Framework | Next.js, React |
+| Language | TypeScript |
+| Styling | CSS, Lucide icons |
+| Storage | Browser localStorage |
 
-The included data is **synthetic practice data**, not actual retailer or customer records. It contains 720 generated orders with deliberate duplicates, inconsistent region names and missing ratings for cleaning exercises. The app guides and tracks practical work; it does not automatically grade external files, execute SQL or provide a full theory course.
-
-## Technology
-
-Next.js · React · TypeScript · CSS · Lucide icons · browser localStorage
+### Project structure
 
 ```text
 app/
@@ -63,7 +107,14 @@ public/
 
 ## Storage and privacy
 
-This public repository contains a standalone version of the same learning workspace. The published personal Site and its authenticated cloud database are separate and are not included. This edition saves progress in your current browser; it requires no service credentials, account or cloud database. Use the JSON backup controls in Settings to move your progress between devices or browsers.
+This public repository is a standalone version of my learning workspace. The personal hosted version and its authenticated cloud database are separate and not included.
 
-No personal learning records, private Site configuration, tokens or production data are included in this repository. Browser storage is not encrypted by the app, so do not enter sensitive or confidential information.
+No account, service credentials or cloud database is required to run this edition. Progress is stored in your current browser, and the JSON backup controls in Settings let you transfer it between browsers or devices.
 
+No personal learning records, private configuration, tokens or production data are included. Browser storage is not encrypted by the app, so avoid entering sensitive or confidential information.
+
+---
+
+<div align="center">
+  <strong>Built to make the journey from learning data analytics to becoming a data analyst more practical and intentional.</strong>
+</div>
