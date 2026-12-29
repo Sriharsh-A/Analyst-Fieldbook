@@ -29,7 +29,7 @@ So I created a workspace that brings structured learning, hands-on practice, por
 
 | Feature | What you can do |
 | :--- | :--- |
-| **Guided curriculum** | Work through 27 hands-on modules with exercises, deliverables, completion criteria and check questions. |
+| **Guided curriculum** | Work through 27 guided work sessions with a business purpose, software setup, step-by-step instructions, checkable steps, hints, deliverables and understanding checks. |
 | **Adaptive daily planner** | Get task recommendations based on your progress, review needs, available study time and internship target. |
 | **Skill tracker** | Track self-assessed proficiency separately from demonstrated module progress. |
 | **Portfolio project** | Complete an end-to-end Retail Operations Analysis project with a practice dataset and milestone checklist. |
@@ -45,7 +45,7 @@ The interface uses a dark-only espresso palette with subtle warm highlights and 
 Rather than treating each tool as a separate course, the curriculum connects them through practical analytical tasks.
 
 1. **Assess** — Set your goals and record your current skill levels.
-2. **Learn and practice** — Complete modules and exercises in your own analytical tools.
+2. **Learn and practice** — Open the recommended session and follow the numbered steps in your own analytical tools. Check off each action as you complete it.
 3. **Demonstrate** — Capture evidence and answer check questions before marking modules complete.
 4. **Review and adapt** — Record difficulties and rebalance your daily plan.
 5. **Build and prepare** — Assemble portfolio deliverables, update your resume and practice interviews.
@@ -72,8 +72,9 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 - Go to **Settings** to enter your study time and target dates.
-- Download the CSV from **Portfolio project**.
-- Open **Daily plan** to start your first study session.
+- On **Overview**, click **Start the project** to open your first guided session.
+- Download the CSV, follow the instructions in Excel, and record your evidence before moving on.
+- Use **Daily plan** to schedule subsequent sessions.
 
 ### Production build
 
@@ -98,6 +99,7 @@ npm start
 app/
   page.tsx        Dashboard, planner, trackers and workflow
   curriculum.ts   Learning modules, exercises and interview bank
+  guidance.ts     Beginner-friendly instructions, hints and outcomes
   globals.css     Dark espresso design system
   layout.tsx      App metadata and layout
 public/
